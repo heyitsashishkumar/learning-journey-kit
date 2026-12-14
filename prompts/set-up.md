@@ -8,8 +8,9 @@ https://github.com/heyitsashishkumar/learning-journey-kit
 
 1. Check that this folder is empty. If it isn't, stop and ask me what to do.
 2. Copy the kit's files here with:
-   git clone --depth 1 https://github.com/heyitsashishkumar/learning-journey-kit .
-   Then delete the kit's .git folder and run git init, so the history starts fresh and is mine.
+   git clone https://github.com/heyitsashishkumar/learning-journey-kit .
+   Then run: git remote rename origin kit
+   That keeps the name "origin" free for my own private repo later.
    If git isn't installed, help me install it, or download the kit's ZIP from GitHub and unzip it here.
 3. Read SESSION_PROTOCOL.md and follow it. My about-me file isn't filled in yet, so start my first-session interview.
 
