@@ -1,0 +1,18 @@
+# Never commit secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Salesforce CLI and editor state inside projects
+.sf/
+.sfdx/
+.localdevserver/
+node_modules/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Your own Claude Code settings on this computer
+.claude/settings.local.json
