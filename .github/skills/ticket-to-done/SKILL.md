@@ -63,7 +63,7 @@ Show the person who asked, and move the ticket to Done. Be ready to answer "Why 
 The ticket: "Escalate urgent cases after four hours."
 
 1. **Questions:** four hours on the clock, or working hours? Whose working hours? Escalate to whom? What counts as urgent? The person who asked answers: working hours, their office's, to the duty manager.
-2. **Options:** a scheduled Apex job, a Flow that waits, or Salesforce's escalation rules. A trigger alone can't do it: a trigger runs only when someone saves a record, and time passing isn't a save. Escalation rules can count business hours, with no code. Check each option's limits in the docs or your org before you choose: that's this step's job.
+2. **Options:** a scheduled Apex job, a Flow that waits, or Salesforce's escalation rules. A trigger alone can't do it: a trigger runs only when a record is created, changed or deleted (by a person or another program), never just because time passes. Escalation rules can count business hours, with no code. Check each option's limits in the docs or your org before you choose: that's this step's job.
 3. **Sandbox:** set up the escalation rule and the business hours there.
 4. **Test:** log a test case, and check when Salesforce plans to escalate it.
 5. **Review:** the AI reviews it like a strict senior, then the lead does.
