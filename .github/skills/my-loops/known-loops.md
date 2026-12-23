@@ -146,7 +146,7 @@ Each loop has what it looks like, why it happens, the way out, and what you have
 
 ### 23. The goldfish
 - **It looks like:** explaining your org again every morning, or a long chat that brings back a bug you already removed.
-- **Why:** each chat starts empty, and a long chat loses its start.
+- **Why:** each chat starts empty, and in a long chat the AI can lose track of what was said earlier.
 - **The way out:** a memory you keep: this folder. Start a fresh chat from your files.
 - **Learn:** nothing new, just the habit.
 
